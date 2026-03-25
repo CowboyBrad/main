@@ -3,155 +3,216 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>EduVault | Syllabi & Learning Hub</title>
+    <title>DraftFlow | Voice or Text to Email Drafts</title>
     <link rel="stylesheet" href="styles.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
   </head>
   <body>
-    <header class="hero">
+    <header class="hero shell">
       <nav class="nav">
-        <div class="logo">EduVault</div>
+        <div class="logo">DraftFlow</div>
         <div class="nav-links">
-          <a href="#features">Features</a>
-          <a href="#collections">Collections</a>
-          <a href="#upload">Upload</a>
-          <a href="#contact" class="cta">Get started</a>
+          <a href="#composer">Compose</a>
+          <a href="#how-it-works">How it works</a>
+          <a href="#drafts">Drafts</a>
         </div>
       </nav>
 
       <section class="hero-content">
-        <div class="hero-text">
-          <p class="eyebrow">All your learning resources, in one place</p>
-          <h1>Build a private library for syllabi, lecture notes, and student tools.</h1>
+        <div class="hero-copy">
+          <p class="eyebrow">Voice notes in, draft emails out</p>
+          <h1>Turn spoken updates or quick text notes into editable email drafts.</h1>
           <p class="subhead">
-            EduVault keeps course documents organized, searchable, and ready to share with your
-            learners or teammates.
+            Capture what you want to say, let the app summarize it into structured emails,
+            and refine each draft before you send anything.
           </p>
-          <div class="hero-actions">
-            <button class="primary">Upload documents</button>
-            <button class="ghost">Browse collections</button>
-          </div>
-          <div class="hero-meta">
+          <div class="hero-points">
             <div>
-              <strong>120+</strong>
-              <span>Documents stored</span>
+              <strong>1</strong>
+              <span>Speak or type your thoughts</span>
             </div>
             <div>
-              <strong>8</strong>
-              <span>Subject tags</span>
+              <strong>2</strong>
+              <span>Generate polished draft emails</span>
             </div>
             <div>
-              <strong>5 mins</strong>
-              <span>Average setup</span>
+              <strong>3</strong>
+              <span>Edit every draft before sending</span>
             </div>
           </div>
         </div>
-        <div class="hero-card">
-          <h2>Quick access</h2>
+
+        <aside class="hero-panel">
+          <p class="panel-label">Suggested use cases</p>
           <ul>
-            <li>
-              <span class="badge">Syllabus</span>
-              EDU 301: Curriculum Design
-            </li>
-            <li>
-              <span class="badge">Unit Plan</span>
-              STEM Lab Week 4
-            </li>
-            <li>
-              <span class="badge">Guide</span>
-              Freshman Onboarding
-            </li>
-            <li>
-              <span class="badge">Resource</span>
-              Remote Learning Toolkit
-            </li>
+            <li>Meeting follow-ups</li>
+            <li>Client status updates</li>
+            <li>Personal reminders turned into outreach emails</li>
+            <li>Sales recap and next-step drafts</li>
           </ul>
-          <button class="secondary">Open library</button>
-        </div>
+          <a href="#composer" class="button primary">Start drafting</a>
+        </aside>
       </section>
     </header>
 
-    <main>
-      <section id="features" class="section">
-        <div class="section-title">
-          <p class="eyebrow">Why EduVault</p>
-          <h2>Organize your academic documents without the clutter.</h2>
-        </div>
-        <div class="grid three">
-          <article class="card">
-            <h3>Smart collections</h3>
-            <p>Group syllabi, lesson plans, and readings by course, semester, or audience.</p>
-          </article>
-          <article class="card">
-            <h3>Instant search</h3>
-            <p>Find key documents fast with tags, keywords, and saved filters.</p>
-          </article>
-          <article class="card">
-            <h3>Secure sharing</h3>
-            <p>Invite collaborators or share read-only links for students and parents.</p>
-          </article>
-        </div>
-      </section>
-
-      <section id="collections" class="section highlight">
-        <div class="section-title">
-          <p class="eyebrow">Featured collections</p>
-          <h2>Your documents, sorted the way you teach.</h2>
-        </div>
-        <div class="grid two">
-          <article class="collection">
-            <h3>Fall 2024 • Humanities</h3>
-            <p>Course outlines, grading rubrics, and weekly reading lists.</p>
-            <ul>
-              <li>Intro to Ethics syllabus</li>
-              <li>Primary source packets</li>
-              <li>Assessment calendar</li>
-            </ul>
-          </article>
-          <article class="collection">
-            <h3>STEM Learning Lab</h3>
-            <p>Lab guides, equipment checklists, and safety procedures.</p>
-            <ul>
-              <li>Chemistry lab syllabus</li>
-              <li>Lab station maps</li>
-              <li>STEM club handbook</li>
-            </ul>
-          </article>
-        </div>
-      </section>
-
-      <section id="upload" class="section">
-        <div class="section-title">
-          <p class="eyebrow">Simple uploads</p>
-          <h2>Drag, drop, and assign files to the right audience.</h2>
-        </div>
-        <div class="upload-card">
+    <main class="shell main-layout">
+      <section id="composer" class="app-card composer-card">
+        <div class="section-heading">
           <div>
-            <h3>Upload center</h3>
-            <p>Store PDFs, Google Docs links, and multimedia resources.</p>
-            <div class="tag-row">
-              <span class="tag">Syllabi</span>
-              <span class="tag">Lesson plans</span>
-              <span class="tag">Policies</span>
-              <span class="tag">Notes</span>
+            <p class="eyebrow">Input</p>
+            <h2>Capture what the user wants to say</h2>
+          </div>
+          <span id="voiceSupportBadge" class="status-badge">Checking voice support…</span>
+        </div>
+
+        <div class="input-grid">
+          <div class="panel">
+            <label class="field-label" for="rawInput">Text or transcribed voice input</label>
+            <textarea
+              id="rawInput"
+              rows="10"
+              placeholder="Example: Follow up with the design team about moving Friday's review to Monday, thank them for the prototype, and ask for final assets by next Wednesday. Also send a shorter note to leadership with the updated timeline."
+            ></textarea>
+            <div class="input-actions">
+              <button id="recordButton" class="button secondary" type="button">
+                Start voice input
+              </button>
+              <button id="generateButton" class="button primary" type="button">
+                Generate email drafts
+              </button>
+              <button id="clearButton" class="button ghost" type="button">Clear</button>
+            </div>
+            <p id="recordingStatus" class="helper-text">
+              Use the microphone button to dictate when browser voice transcription is available.
+            </p>
+          </div>
+
+          <div class="panel">
+            <p class="field-label">Draft setup</p>
+            <div class="form-grid">
+              <label>
+                Draft tone
+                <select id="toneSelect">
+                  <option value="professional">Professional</option>
+                  <option value="friendly">Friendly</option>
+                  <option value="concise">Concise</option>
+                </select>
+              </label>
+              <label>
+                Audience
+                <select id="audienceSelect">
+                  <option value="team">Internal team</option>
+                  <option value="client">Client / external</option>
+                  <option value="leadership">Leadership update</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="summary-box">
+              <p class="summary-label">Detected summary</p>
+              <div id="summaryOutput" class="summary-output empty">
+                Summaries will appear here after the user speaks or types.
+              </div>
+            </div>
+
+            <div class="tip-box">
+              <h3>What this prototype does</h3>
+              <ul>
+                <li>Accepts typed input or browser-based voice transcription.</li>
+                <li>Breaks the message into one or more email-ready drafts.</li>
+                <li>Keeps drafts editable so the user can revise before sending.</li>
+              </ul>
             </div>
           </div>
-          <button class="primary">Start uploading</button>
+        </div>
+      </section>
+
+      <section id="how-it-works" class="app-card process-card">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Workflow</p>
+            <h2>How the experience maps to your requirements</h2>
+          </div>
+        </div>
+
+        <div class="step-grid">
+          <article class="step-card">
+            <span class="step-number">01</span>
+            <h3>User speaks or types</h3>
+            <p>
+              The app accepts free-form text input and can append live browser speech
+              transcription when supported.
+            </p>
+          </article>
+          <article class="step-card">
+            <span class="step-number">02</span>
+            <h3>Program summarizes into draft emails</h3>
+            <p>
+              A lightweight summarizer identifies the core purpose, action items, and likely
+              recipients, then creates one or more draft emails.
+            </p>
+          </article>
+          <article class="step-card">
+            <span class="step-number">03</span>
+            <h3>User edits before sending</h3>
+            <p>
+              Every draft is generated inside editable fields so the user can change the subject,
+              recipient, or body before any future send step is added.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="drafts" class="app-card drafts-card">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Draft emails</p>
+            <h2>Review and edit the generated drafts</h2>
+          </div>
+          <span id="draftCount" class="draft-count">0 drafts</span>
+        </div>
+
+        <div id="draftList" class="draft-list empty-state">
+          <div class="empty-message">
+            <h3>No drafts yet</h3>
+            <p>Generate drafts from text or voice input to review them here.</p>
+          </div>
         </div>
       </section>
     </main>
 
-    <footer id="contact" class="footer">
-      <div>
-        <h2>Ready to keep every syllabus handy?</h2>
-        <p>Launch your personal archive and access it anywhere.</p>
-      </div>
-      <button class="secondary">Create your workspace</button>
-    </footer>
+    <template id="draftTemplate">
+      <article class="draft-item">
+        <div class="draft-header">
+          <h3>Email draft</h3>
+          <span class="editable-pill">Editable</span>
+        </div>
+        <div class="draft-fields">
+          <label>
+            To
+            <input type="text" class="draft-to" />
+          </label>
+          <label>
+            Subject
+            <input type="text" class="draft-subject" />
+          </label>
+          <label>
+            Body
+            <textarea class="draft-body" rows="10"></textarea>
+          </label>
+        </div>
+        <div class="draft-footer">
+          <button type="button" class="button ghost copy-button">Copy body</button>
+          <span class="helper-text">Review and edit this draft before using it in your email tool.</span>
+        </div>
+      </article>
+    </template>
+
+    <script src="script.js"></script>
   </body>
 </html>
